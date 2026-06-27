@@ -1,0 +1,17 @@
+name: ark_resources_finder
+description: Ark resource spawn points prototype (The Island)
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/maps.json

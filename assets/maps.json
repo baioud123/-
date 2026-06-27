@@ -1,0 +1,34 @@
+{
+  "maps": [
+    {
+      "map_id": "the_island",
+      "name_en": "The Island",
+      "name_zh": "主岛 (The Island)",
+      "image_url": "https://example.com/maps/the_island_highres.png",
+      "coord_system": "0-100",
+      "bounds": { "min_x": 0, "max_x": 100, "min_y": 0, "max_y": 100 },
+      "resources": [
+        {
+          "resource_id": "metal",
+          "name_en": "Metal",
+          "name_zh": "金属",
+          "icon": "",
+          "points": [
+            { "x": 42.9, "y": 39.2, "note_en": "Volcano ridge - high metal", "note_zh": "火山脊 - 高产金属", "source": "https://ark.wiki.gg/wiki/Resource_Map/The_Island" },
+            { "x": 86.5, "y": 35.4, "note_en": "Far's Peak - peak metal", "note_zh": "远峰 - 山顶金属", "source": "https://ark.wiki.gg/wiki/Resource_Map/The_Island" }
+          ]
+        },
+        {
+          "resource_id": "crystal",
+          "name_en": "Crystal",
+          "name_zh": "晶体",
+          "icon": "",
+          "points": [
+            { "x": 42.9, "y": 39.2, "note_en": "Volcano summit", "note_zh": "火山顶 - 晶体", "source": "https://ark.wiki.gg/wiki/Resource_Map/The_Island" },
+            { "x": 35.8, "y": 54.9, "note_en": "Frozen Tooth slopes", "note_zh": "冰牙斜坡", "source": "https://ark.wiki.gg/wiki/Resource_Map/The_Island" }
+          ]
+        }
+      ]
+    }
+  ]
+}
